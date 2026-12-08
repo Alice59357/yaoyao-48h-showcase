@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YaoYao Studio · 48 小时作品发布会</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Apple-style Frosted Global Navigation -->
+  <header class="global-nav" id="globalNav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>YaoYao Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#lemo">Lemo 10 风格</a>
+        <a href="#watercolor">水彩 2D</a>
+        <a href="#remotion">Remotion 动效</a>
+        <a href="#course">线下课 v2</a>
+        <a href="#bento">系统与交付</a>
+        <a href="#timeline">48h 轨迹</a>
+      </nav>
+      <a href="#lemo" class="nav-cta">立即观赏</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 00. KEYNOTE HERO ==================== -->
+    <section class="section-dark hero-section">
+      <div class="hero-ambient"></div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">2026.12.07 — 12.08 · 48 HOURS STUDIO DROP</p>
+        <h1 class="hero-title reveal">
+          48 小时。<br />
+          <span class="text-gradient-titanium">一个人，一家超级工作室。</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          从 10 种程序化动画、手绘水彩 2D 短片、Remotion 数据动效工厂，到 103 页 Antigravity 线下课体系与混合云端剪辑流水线。两天内的全部核心作品，按发布会规格逐一陈列。
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#lemo" class="btn btn-primary">探索全部作品</a>
+          <button class="btn btn-link" id="heroPlayReelBtn" type="button">
+            观看代表作样片 <span class="chevron">›</span>
+          </button>
+        </div>
+
+        <!-- Keynote Telemetry Metrics -->
+        <div class="metrics-bar reveal">
+          <div class="metric-item">
+            <div class="metric-value">48<span class="metric-unit">h</span></div>
+            <div class="metric-label">连续高密度创作</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">19<span class="metric-unit">支</span></div>
+            <div class="metric-label">1080p 动画与动效成片</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">103<span class="metric-unit">页</span></div>
+            <div class="metric-label">Antigravity 线下课 v2</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">7<span class="metric-unit">套</span></div>
+            <div class="metric-label">可交付工作流与工具包</div>
+          </div>
+        </div>
+
+        <!-- Hero Cinema Frame -->
+        <div class="hero-stage reveal">
+          <div class="device-bezel">
+            <div class="device-screen">
+              <video
+                id="heroVideo"
+                src="./assets/lemo/10.mp4"
+                poster="./assets/posters/lemo-10.jpg"
+                muted
+                loop
+                playsinline
+                autoplay
+              ></video>
+              <div class="hero-video-overlay">
+                <div class="hero-video-meta">
+                  <span class="pill-badge">FEATURED REEL · 1080P</span>
+                  <h3>深色发布会 · 三个月没打开剪映</h3>
+                </div>
+                <button class="glass-play-btn" id="heroExpandBtn" type="button" aria-label="全屏有声播放">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                  <span>影院模式播放</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01. LEMO OPUSCAR 10 STYLES ==================== -->
+    <section class="section-dark section-product" id="lemo">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow accent-blue">PRO MOTION STUDIO · 10 VISUAL LANGUAGES</p>
+          <h2 class="section-title">LemoOpuscar 动画工作室</h2>
+          <p class="section-subtitle">
+            十种截然不同的视觉语法，从瑞士网格排版到中国水墨、纸雕灯影与 CRT 终端。<br class="desktop-br" />
+            点选下方任意风格，即刻在影院画框中实机试看。
+          </p>
+          <div class="header-links">
+            <button class="btn-text-link" id="openLemoOverviewBtn" type="button">
+              查看 10 种风格总览长图 <span class="chevron">›</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive 10-Style Flagship Cinema -->
+        <div class="lemo-showcase reveal">
+          <div class="lemo-stage">
+            <div class="lemo-video-wrap">
+              <video
+                id="lemoMainVideo"
+                src="./assets/lemo/01.mp4"
+                poster="./assets/posters/lemo-01.jpg"
+                controls
+                playsinline
+                preload="metadata"
+              ></video>
+            </div>
+            <div class="lemo-info-bar">
+              <div class="lemo-info-left">
+                <span class="style-index" id="lemoIndex">STYLE 01 / 10</span>
+                <h3 class="style-name" id="lemoTitle">瑞士动态排版 · AI 项目倒三角法则</h3>
+                <p class="style-desc" id="lemoDesc">极简国际主义网格与高精度动态排版，用理性视觉结构拆解 AI 项目的核心优先级。</p>
+              </div>
+              <div class="lemo-info-actions">
+                <button class="icon-circle-btn" id="lemoPrevBtn" type="button" aria-label="上一个风格">‹</button>
+                <button class="icon-circle-btn" id="lemoNextBtn" type="button" aria-label="下一个风格">›</button>
+                <button class="btn btn-secondary-dark" id="lemoCinemaBtn" type="button">全屏影院</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10-Style Interactive Thumbnail Dock -->
+          <div class="lemo-dock" id="lemoDock" role="tablist" aria-label="10 种动画风格切换">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02. WATERCOLOR 2D STUDIO ==================== -->
+    <section class="section-light section-product" id="watercolor">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow accent-warm">P5.JS + P5.BRUSH · 31 EMOTIONS · 5 CAMERA ANGLES</p>
+          <h2 class="section-title">水彩 2D 卡通工作室</h2>
+          <p class="section-subtitle">
+            当手绘水彩纸纹遇见程序化动画引擎。内置 31 种角色情绪与 5 个机位视角，<br class="desktop-br" />
+            给一段口播稿，即可多线程渲染 1080p 手绘卡通短片。
+          </p>
+        </div>
+
+        <!-- Dual Watercolor Feature Films -->
+        <div class="two-col-films reveal">
+          <article class="film-card light-card" data-lightbox-video="./assets/watercolor/01-energy-leak.mp4" data-lightbox-title="水彩 2D 短片 01 · 不舒服的环境就是漏电" data-lightbox-desc="基于 p5.js + p5.brush 手绘水彩引擎渲染，将情绪消耗具象化为“环境漏电”的视觉隐喻。">
+            <div class="film-thumb">
+              <img src="./assets/posters/wc-01.jpg" alt="不舒服的环境就是漏电" loading="lazy" />
+              <div class="play-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+              </div>
+              <span class="film-tag">FILM 01 · 情绪隐喻</span>
+            </div>
+            <div class="film-body">
+              <h3>不舒服的环境就是漏电</h3>
+              <p>手绘水彩纸纹与温暖光效结合，用小机器人角色演绎能量边界与环境选择。</p>
+              <span class="card-cta">点击播放成片 ›</span>
+            </div>
+          </article>
+
+          <article class="film-card light-card" data-lightbox-video="./assets/watercolor/02-ai-crypto.mp4" data-lightbox-title="水彩 2D 短片 02 · AI 为何撼动加密货币（1.2x 精简字幕版）" data-lightbox-desc="把硬核科技金融议题转化为轻松易懂的手绘 2D 科普动画，配 1.2x 精简字幕与分镜质检。">
+            <div class="film-thumb">
+              <img src="./assets/posters/wc-02.jpg" alt="AI为何撼动加密货币" loading="lazy" />
+              <div class="play-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+              </div>
+              <span class="film-tag">FILM 02 · 1.2× 精简字幕版</span>
+            </div>
+            <div class="film-body">
+              <h3>AI 为何撼动加密货币</h3>
+              <p>从脚本、配音、水彩分镜到 1.2 倍速精简字幕一键压制，硬核观点也能温暖出圈。</p>
+              <span class="card-cta">点击播放成片 ›</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Studio Specs + Storyboard Contact Sheet -->
+        <div class="wc-detail-grid reveal">
+          <div class="wc-specs-card">
+            <div class="spec-row">
+              <div class="spec-num">31</div>
+              <div>
+                <h4>种角色情绪库</h4>
+                <p>覆盖惊喜、思考、疲惫、灵光乍现等微表情，精准对齐口播情绪曲线。</p>
+              </div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-num">5</div>
+              <div>
+                <h4>组电影机位视角</h4>
+                <p>特写、中景、俯拍与笔刷转场自由编排，彻底告别静态 PPT 感。</p>
+              </div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-num">1080p</div>
+              <div>
+                <h4>Headless 多线程渲染</h4>
+                <p>配套 `studio.html` 浏览器拖进度条预览 + `render.mjs` 抽帧质检与成片输出。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wc-sheet-card" data-lightbox-image="./assets/watercolor/sheet-ai-crypto.jpg" data-lightbox-title="水彩 2D 分镜抽帧质检表 · AI 为何撼动加密货币" data-lightbox-desc="通过 render.mjs 自动抽帧生成的分镜总览图，用于在最终渲染前把控每一幕的构图与字幕安全区。">
+            <div class="sheet-header">
+              <span class="pill-badge-light">QA CONTACT SHEET</span>
+              <span class="zoom-hint">点击放大查看 ↗</span>
+            </div>
+            <img src="./assets/watercolor/sheet-ai-crypto.jpg" alt="水彩分镜抽帧表" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. REMOTION MOTION FACTORY ==================== -->
+    <section class="section-dark section-product" id="remotion">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow accent-purple">1920×1080 @ 30FPS · DARK & CREAM DUAL THEME</p>
+          <h2 class="section-title">Remotion 动效工厂</h2>
+          <p class="section-subtitle">
+            专为高密度科技与 AI 实战中长视频打造的数据驱动动效模板库。<br class="desktop-br" />
+            传入 JSON 数据即渲染成片，支持暗黑研报风与奶油杂志风一键切换。
+          </p>
+        </div>
+
+        <!-- Featured Masterpiece: VideoOverlayDemo -->
+        <div class="remotion-hero-card reveal" data-lightbox-video="./assets/remotion/demo-composed.mp4" data-lightbox-title="VideoOverlayDemo · 横版口播 + 动效全屏切入 + 画中画合成器" data-lightbox-desc="在 Remotion 中通过时间轴配置 cues，自动完成横版口播视频与数据动效卡片的全屏切入及右下角画中画陪跑。">
+          <div class="remotion-hero-media">
+            <img src="./assets/posters/remotion-demo-composed.jpg" alt="Remotion 合成器成片" loading="lazy" />
+            <div class="play-badge large">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+            </div>
+          </div>
+          <div class="remotion-hero-info">
+            <span class="pill-badge">COMPOSITOR DEMO · 全自动合成</span>
+            <h3>口播 + 动效 + 画中画一体合成器</h3>
+            <p>只需配置时间点与 JSON 内容，自动调度全屏信息卡切入与右下角人像画中画陪跑，让长视频剪辑彻底代码化。</p>
+            <span class="btn-text-link">播放完整合成样片 <span class="chevron">›</span></span>
+          </div>
+        </div>
+
+        <!-- 6 Reusable Templates Grid -->
+        <div class="remotion-grid reveal" id="remotionGrid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. AI-IP 3-DAY COURSE V2 ==================== -->
+    <section class="section-white section-product" id="course">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow accent-blue">ANTIGRAVITY EDITION · 103 SLIDES · CODE-BUILT</p>
+          <h2 class="section-title">三天线下课 v2</h2>
+          <p class="section-subtitle">
+            将整套 AI-IP 三天线下课 Keynote 全面升级至 Antigravity 体系。<br class="desktop-br" />
+            用代码工程化生成 103 页全新幻灯片，每一页都经过视觉 QA 检验。
+          </p>
+        </div>
+
+        <!-- Apple Segmented Control -->
+        <div class="segmented-wrap reveal">
+          <div class="segmented-control" role="tablist" aria-label="课程日程切换">
+            <button class="seg-btn active" data-day="day1" role="tab" aria-selected="true">Day 1 · 认知重构与底座</button>
+            <button class="seg-btn" data-day="day2" role="tab" aria-selected="false">Day 2 · Agent 工作流实战</button>
+            <button class="seg-btn" data-day="day3" role="tab" aria-selected="false">Day 3 · IP 变现与系统交付</button>
+          </div>
+        </div>
+
+        <!-- Course Preview Stage -->
+        <div class="course-stage reveal">
+          <div class="course-visual" id="courseVisualCard">
+            <img id="courseSheetImg" src="./assets/course/day1.png" alt="Day 1 课件总览" />
+            <div class="course-zoom-pill">点击查看大图 ↗</div>
+          </div>
+          <div class="course-details">
+            <span class="pill-badge-light" id="courseDayBadge">DAY 01 · DECK KIT</span>
+            <h3 id="courseDayTitle">从「自己干活」到「搭建 Antigravity 个人系统」</h3>
+            <p id="courseDayDesc">彻底打通个人 IP 与多 Agent 协作的底层心法，建立标准化的工作区、Skill 资产库与内容生产底座。</p>
+            <ul class="course-highlights" id="courseHighlights">
+              <li>全量基于 Node.js `deck_kit.js` 工程化排版生成</li>
+              <li>从旧体系无缝迁移至 Antigravity 最新工作流</li>
+              <li>配套导出完整讲师版 Markdown 逐页讲义</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05. SYSTEMS & DELIVERY BENTO GRID ==================== -->
+    <section class="section-light section-product" id="bento">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">WORKFLOWS · CLIENT DELIVERY · INFRASTRUCTURE</p>
+          <h2 class="section-title">不止作品，更是可复制的系统。</h2>
+          <p class="section-subtitle">
+            这两天同步落地的 4 套高价值交付中台与工具包，把经验沉淀为客户拿来即用的生产力。
+          </p>
+        </div>
+
+        <div class="bento-grid reveal">
+          <!-- Bento 1: Wide Dark Card - Cloud Editing Pipeline -->
+          <article class="bento-card bento-wide bento-dark">
+            <div class="bento-top">
+              <span class="pill-badge">HYBRID PIPELINE · COLAB GPU</span>
+              <h3>帆姐 · 本机粗剪 + 云端包装混合工作流</h3>
+              <p>打通「先抽音频 → 云端 Colab GPU 转写 → 本机审稿粗剪 → 云端包装封面 → 本机发布」全链路，同步上线 Anthropic 风格项目蓝图网站。</p>
+            </div>
+            <div class="pipeline-flow">
+              <div class="pipe-node"><span>01</span>抽轻量音频</div>
+              <div class="pipe-arrow">→</div>
+              <div class="pipe-node"><span>02</span>Colab GPU 转写</div>
+              <div class="pipe-arrow">→</div>
+              <div class="pipe-node"><span>03</span>本机审稿粗剪</div>
+              <div class="pipe-arrow">→</div>
+              <div class="pipe-node"><span>04</span>云端包装封面</div>
+              <div class="pipe-arrow">→</div>
+              <div class="pipe-node"><span>05</span>一键多端发布</div>
+            </div>
+            <div class="bento-footer-links">
+              <a href="https://alice59357.github.io/fanjie-project-blueprint/" target="_blank" rel="noopener" class="btn-text-link">
+                访问已上线的项目蓝图页 <span class="chevron">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Bento 2: Douyin CLI & Auto Publisher -->
+          <article class="bento-card bento-white">
+            <span class="pill-badge-light">CLIENT TOOLKIT · 2 PACKAGES</span>
+            <h3>抖音 CLI 分析包 & 多平台定时发布</h3>
+            <p>为客户打包好的桌面即用工具：扫码授权一键扒取近 3 个月账号数据并自动洞察；配套多平台视频定时发布工具包，解放日常运营。</p>
+            <div class="tag-cloud">
+              <span>macOS / Win 一键运行</span>
+              <span>3 个月数据洞察</span>
+              <span>定时发布打包</span>
+            </div>
+          </article>
+
+          <!-- Bento 3: Skills Matrix -->
+          <article class="bento-card bento-white">
+            <span class="pill-badge-light">AGENT SKILLS · 4 MODULES</span>
+            <h3>专属 Skill 资产矩阵</h3>
+            <p>提炼高势能文案与产品研发能力为可复用 Skill，并对小程序底层代码做激进瘦身（精简 50%+ 冗余代码），独立建仓。</p>
+            <div class="tag-cloud">
+              <span>wisdom-moments</span>
+              <span>lecture-to-moments</span>
+              <span>koubo-claude-editorial</span>
+              <span>industry-classroom-lite</span>
+            </div>
+          </article>
+
+          <!-- Bento 4: Real-time Voice Summary -->
+          <article class="bento-card bento-wide bento-gradient">
+            <div class="bento-split">
+              <div>
+                <span class="pill-badge-light">ZERO-CODE DELIVERY GUIDE</span>
+                <h3>语音实时转写与自定义 AI 总结方案</h3>
+                <p>面向会议、访谈与听课场景的客户交付指南：免机器人入会、本地静默采音、自由切换大模型与 100% 自定义复盘 Prompt，覆盖 Anarlog、Glass 与 Meetily 三套开源选型。</p>
+              </div>
+              <div class="mini-compare">
+                <div class="mini-row"><strong>Anarlog</strong><span>首选 · 免费自定义模板</span></div>
+                <div class="mini-row"><strong>Glass</strong><span>桌面隐形悬浮窗实时总结</span></div>
+                <div class="mini-row"><strong>Meetily</strong><span>跨平台 · 支持本地 Ollama</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06. 48-HOUR TIMELINE ==================== -->
+    <section class="section-dark section-timeline" id="timeline">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">CHRONOLOGY · DEC 7 — DEC 8, 2026</p>
+          <h2 class="section-title">48 小时高密度轨迹</h2>
+        </div>
+
+        <div class="timeline-grid reveal">
+          <div class="timeline-col">
+            <div class="timeline-date">12 月 7 日 · Day 1</div>
+            <div class="timeline-item">
+              <span class="tl-dot"></span>
+              <div>
+                <h4>抖音 CLI 数据分析包 & Remotion 动效工厂</h4>
+                <p>打包可发客户的抖音数据分析工具包，并建成 6 套模板 + 画中画合成器的 Remotion 动效工厂。</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot"></span>
+              <div>
+                <h4>帆姐深度陪跑与 2 个朋友圈 Skill</h4>
+                <p>梳理 5 份闭门会纪要，提炼 `wisdom-moments` 与 `lecture-to-moments`，上线项目蓝图网站。</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot"></span>
+              <div>
+                <h4>AI-IP 三天线下课 v2 全量升级</h4>
+                <p>用代码工程化生成 103 页 Antigravity 新版课件，完成 3 天课程完整 QA 质检。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-col">
+            <div class="timeline-date">12 月 8 日 · Day 2</div>
+            <div class="timeline-item">
+              <span class="tl-dot active"></span>
+              <div>
+                <h4>LemoOpuscar 10 种风格动画全量出片</h4>
+                <p>从凌晨攻克 10 套差异化视觉风格样片，覆盖瑞士排版、水墨、纸雕、像素 RPG 到深色发布会。</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot active"></span>
+              <div>
+                <h4>云端混合剪辑 & 小程序瘦身 & 交付工具包</h4>
+                <p>初始化 Colab 混合剪辑工作区、删减 50%+ 小程序冗余代码、交付语音实时总结指南与定时发布工具。</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot active"></span>
+              <div>
+                <h4>水彩 2D 卡通工作室双片连发</h4>
+                <p>完成《不舒服的环境就是漏电》与《AI 为何撼动加密货币》1.2x 精简字幕版两部手绘卡通成片。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">YaoYao Studio · 48 Hours Showcase</div>
+      <div class="footer-note">Designed with Apple-inspired minimalism · Dec 7–8, 2026 · All works rendered locally</div>
+    </div>
+  </footer>
+
+  <!-- ==================== GLOBAL CINEMA LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭">✕</button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
